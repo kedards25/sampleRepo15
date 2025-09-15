@@ -1,0 +1,12 @@
+html in black and white
+CSS
+Cascading Style Sheet
+Cascade means taking priority over the others.
+
+Types of CSS
+inline
+	<p style="color:red"></p>
+internal
+	we provide style in head part 
+external
+	We create the separate style sheet

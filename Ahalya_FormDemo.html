@@ -1,0 +1,207 @@
+<html>
+    <head>
+        <title>
+            Form Demo
+        </title>
+    </head>
+    <body>
+        <form action="Soam_WebLayoutDemo.html" autocomplete="on">
+            <table>
+                <tr>
+                    <td>
+                        <label for="usr">Enter you name or else the world is going to explode</label>
+                    </td>
+                    <td>
+                        <input type="text" name="user" id="usr" required autofocus placeholder="Enter your name" title="please add your unusual name">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="age">Enter you age or else....</label>
+                    </td>
+                    <td>
+                        <input type="text" name="age" id="age" placeholder="Enter your age" title="please add your unusual age">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="name">please enter your nickname (probabaly weird) and hopefully unique</label>
+                    </td>
+                    <td>
+                        <input type="text" name="name" id="name" placeholder="Enter your nickname" title="please add your weird nickname">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="Surname">please enter your embarasing Surname</label>
+                    </td>
+                    <td>
+                        <input type="text" name="Surname" id="Surname" title="please add your embarasing Surname">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="pwd">Enter your quite unusual and not so secret passcode or else.....</label>
+                    </td>
+                    <td>
+                        <input type="password" name="pass" id="pwd" required pattern="[a-zA-Z1-10]{10}" title="it is nessessary to enter 10 charecters or else.......">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="dt">Enter your not so common date of birth</label>
+                    </td>
+                    <td>
+                        <input type="date" name="dob" id="dt" required title="please add your rare (if it is) date of birth">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="">Enter Your extra long wierd Email ID</label>
+                    </td>
+                    <td>
+                        <input type="email" name="mail" id="mail" required title="please add your extra long and boring email id">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="web">Enter your quite useless and fake website</label>
+                    </td>
+                    <td>
+                        <input type="url" name="" id="web" required title="dont forget to add https://">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="num">Enter your out of the world and made up, non existing contact number</label>
+                    </td>
+                    <td>
+                        <input type="tel" name="" id="num" title="add your ten digit contact number ">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label>Select your amazing gender</label>
+                    </td>
+                    <td>
+                        <input type="radio" name="gen" id="F" >
+                        <label for="F">Female</label>
+                        <input type="radio" name="gen" id="M">
+                        <label for="M">Male</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label>Choose any type of book you have an interest in</label>
+                    </td>
+                    <td>
+                        <input type="checkbox" name="Comic" id="com" value="cmc">
+                        <label for="com">Comics</label>
+                        <input type="checkbox" name="Mystery" id="mstry" value="myst">
+                        <label for="mstry">Mystery</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label>Choose your favorite book or books</label>
+                    </td>
+                    <td>
+                        <input type="checkbox" name="Harry Potter" id="hp" value="hypr">
+                        <label for="hp">Harry Potter</label>
+                        <input type="checkbox" name="Matilda" id="ma" value="mtla">
+                        <label for="ma">Matilda</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="bookChoice"></label>
+                    </td>
+                    <td>
+                        <select name="Parts" id="bookChoice">
+                            <option disabled>Select any one of the HP (Harry Potter) books</option>
+                            <option value="pt1">Harry Potter and the philosiphers stone</option>
+                            <option value="pt2">Harry Potter and the chamber of secrets</option>
+                            <option value="pt3">Harry Potter and the prisoner of askaban</option>
+                            <option value="pt4">Harry Potter and the goblet of fire</option>
+                            <option value="pt5">Harry Potter and the order of phoenix</option>
+                            <option value="pt6">Harry Potter and the half blood prince</option>
+                            <option value="pt7">Harry Potter and the dethly hallows</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="bookChoice"></label>
+                    </td>
+                    <td>
+                        <select name="Parts" id="bookChoice" multiple>
+                            <option>Select any one of the books</option>
+                            <option value="pt1">Boy</option>
+                            <option value="pt2">Matilda</option>
+                            <option value="pt3">James and the giant peach</option>
+                            <option value="pt4">Mr fox</option>
+                            <option value="pt5">Georges marvolous medicine</option>
+                            <option value="pt6">BFG</option>
+                            <option value="pt7">Billie and the minipins</option>
+                            <option value="pt8">Esiotrot</option>
+                            <option value="pt9">Magic finger</option>
+                            <option value="pt10">Giraffe, Pelly and me</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="bookChoice"></label>
+                    </td>
+                    <td>
+                        <select name="Parts" id="bookChoice">
+                            <option disabled>Select any one of the books</option>
+                            <optgroup label="Harry Potter">
+                                <option value="pt1">The secret seven series</option>
+                                <option value="pt2">The famous five series</option>
+                                <option value="pt3">Percy Jacson series</option>
+                                <option value="pt4">Harry potter series</option>
+                                <option value="pt5">Mysterious Benidict society series</option>
+                                <option value="pt6">Enid blyton series</option>
+                                <option value="pt7">Unstopable us series</option>
+                            </optgroup>
+                            <optgroup label="Random">
+                                <option value="rnd1">The girl who drank the moon</option>
+                                <option value="rnd2">Black beauty</option>
+                                <option value="rnd3">Georges secret key to the universe</option>
+                                <option value="rnd4">Rebel girls</option>
+                                <option value="rnd5">Boys who dare to be different</option>
+                                <option value="rnd6">Maria Montessori</option>
+                                <option value="rnd7">Ann Frank</option>
+                            </optgroup>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="addr">Enter your address: </label>
+                    </td>
+                    <td>
+                        <textarea name="adr" id="addr" rows="5" cols="20"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="submit" value="Enter">
+                    </td>
+                    <td>
+                        <input type="reset" value="Cancel">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <br><br><br><br><br><br>
+                        <center>
+                            &copy;2025 Ahalya
+                        </center>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </body>
+</html>
